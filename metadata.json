@@ -1,0 +1,5 @@
+{
+  "name": "LeadSight AI Dashboard",
+  "description": "A high-performance, live lead workability dashboard powered by Gemini AI. Visualizes complex lead data across teams with real-time analytics, AI-driven insights, and creative tools.",
+  "requestFramePermissions": []
+}
